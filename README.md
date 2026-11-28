@@ -80,7 +80,7 @@ python mediasorteer.py
 
 **Optioneel:**
 - Voor muziekherkenning: een gratis **AcoustID-sleutel**, aan te vragen via [acoustid.org/new-application](https://acoustid.org/new-application). Plak hem in *Instellingen → AcoustID-sleutel*. Het programma `fpcalc` (Chromaprint) wordt de eerste keer automatisch gedownload.
-- Zet een `wapen.png` naast `mediasorteer.py`, dan verschijnt die in het venster *Over*.
+- Het wapen (`wapen.png` / `wapen.ico`) staat in de kop, als venstericoon en in het venster *Over*. Vervang het bestand door een eigen afbeelding als je dat wilt.
 
 ---
 
@@ -141,6 +141,7 @@ De datum van een foto komt, in deze volgorde, uit:
 | `ms_cd.py` | Audio-CD lezen (Windows), disc-ID, rippen |
 | `ms_sd.py` | SD-kaart: projecten, ruimte, schrijven, integriteitscontrole |
 | `start.bat` | Installeert pakketten en start het programma |
+| `wapen.png`, `wapen.ico` | Wapen van ENDLESS (logo en venstericoon) |
 
 Instellingen, de analyse-cache, SD-projecten en logboeken (voor *ongedaan maken*) staan in `%USERPROFILE%\.mediasorteer`.
 
@@ -152,4 +153,4 @@ Instellingen, de analyse-cache, SD-projecten en logboeken (voor *ongedaan maken*
 
 ---
 
-Gemaakt door **Joris Zuijdervliet (ENDLESS)**
+<p align="center"><img src="wapen.png" height="110" alt="ENDLESS"><br>Gemaakt door <b>Joris Zuijdervliet (ENDLESS)</b></p>

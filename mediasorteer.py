@@ -3487,6 +3487,13 @@ class MainWindow(QMainWindow):
             wi.setPixmap(ui.pixmap("warn", "#ffcc66", 18))
             head.addWidget(wi)
             head.addWidget(wl)
+        if logo:
+            wp = QLabel()
+            wp.setPixmap(QPixmap(str(logo)).scaledToHeight(62, Qt.SmoothTransformation))
+            wp.setToolTip("ENDLESS")
+            ui.glow(wp, "#ffb347", 22, 90)
+            head.addWidget(wp)
+            head.addSpacing(10)
         for name, tip, cb in (("gear", "Instellingen", lambda: self.show_section("settings")), ("info", "Over", self.about)):
             b = QToolButton()
             b.setObjectName("hdr")
